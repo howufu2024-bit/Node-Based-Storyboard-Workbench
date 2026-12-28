@@ -1,0 +1,395 @@
+{
+  "app": "duo-jiao-se-jie-dian-fen-jing-gong-zuo-tai",
+  "kind": "multi-character-node-storyboard",
+  "version": 2,
+  "exportedAt": "2026-12-23T04:21:00+08:00",
+  "graph": {
+    "nodes": [],
+    "edges": [],
+    "settings": {
+      "theme": "dark",
+      "colors": {},
+      "layoutVersion": 2
+    }
+  },
+  "presets": [
+    {
+      "id": "tokenloop-cinema-v1-001",
+      "category": "camera",
+      "name": "極近特寫 ECU",
+      "value": "extreme close-up of a small facial detail, tightly cropped",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-002",
+      "category": "camera",
+      "name": "膝上景 American shot",
+      "value": "medium long shot framed from knees upward",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-003",
+      "category": "camera",
+      "name": "雙人鏡頭 Two-shot",
+      "value": "balanced two-shot with both subjects clearly separated in frame",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-004",
+      "category": "camera",
+      "name": "主觀鏡頭 POV",
+      "value": "first-person viewpoint from the subject's eye level",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-005",
+      "category": "camera",
+      "name": "平視 Eye level",
+      "value": "eye-level framing with a level horizon",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-006",
+      "category": "camera",
+      "name": "鳥瞰 Top-down",
+      "value": "directly overhead view, camera perpendicular to the ground",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-007",
+      "category": "camera",
+      "name": "24mm 廣角",
+      "value": "24mm wide-angle perspective, expansive environment",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-008",
+      "category": "camera",
+      "name": "50mm 標準焦段",
+      "value": "50mm lens look, balanced natural perspective",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-009",
+      "category": "camera",
+      "name": "135mm 望遠",
+      "value": "135mm telephoto look, compressed background",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-010",
+      "category": "camera",
+      "name": "微距 Macro",
+      "value": "macro close-up revealing fine surface textures",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-011",
+      "category": "camera",
+      "name": "三分法構圖",
+      "value": "rule-of-thirds composition with deliberate negative space",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-012",
+      "category": "camera",
+      "name": "對稱構圖",
+      "value": "centered symmetrical composition with balanced architectural lines",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-013",
+      "category": "camera",
+      "name": "前景框景",
+      "value": "foreground framing through a doorway or window",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-014",
+      "category": "camera",
+      "name": "深焦構圖",
+      "value": "deep focus with foreground and background both readable",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-015",
+      "category": "camera",
+      "name": "淺景深",
+      "value": "shallow depth of field with clear subject separation",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-016",
+      "category": "camera",
+      "name": "運鏡：推近 Dolly in",
+      "value": "the camera slowly moves forward toward the subject",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-017",
+      "category": "camera",
+      "name": "運鏡：拉遠 Dolly out",
+      "value": "the camera smoothly moves backward, revealing the surroundings",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-018",
+      "category": "camera",
+      "name": "運鏡：水平搖攝 Pan",
+      "value": "the camera pans horizontally from a fixed position",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-019",
+      "category": "camera",
+      "name": "運鏡：垂直搖攝 Tilt",
+      "value": "the camera tilts upward from a fixed position",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-020",
+      "category": "camera",
+      "name": "運鏡：側向跟拍 Tracking",
+      "value": "the camera tracks alongside the moving subject at matching speed",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-021",
+      "category": "camera",
+      "name": "運鏡：環繞 Orbit",
+      "value": "the camera arcs smoothly around the subject while maintaining focus",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-022",
+      "category": "camera",
+      "name": "運鏡：升降 Crane",
+      "value": "the camera rises smoothly to reveal the wider environment",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-023",
+      "category": "camera",
+      "name": "運鏡：手持 Handheld",
+      "value": "subtle handheld camera movement with natural micro-shake",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-024",
+      "category": "camera",
+      "name": "運鏡：焦點轉移 Rack focus",
+      "value": "focus shifts gradually from foreground detail to background subject",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-025",
+      "category": "camera",
+      "name": "運鏡：變焦 Zoom",
+      "value": "the focal length changes gradually while the camera position remains fixed",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-026",
+      "category": "camera",
+      "name": "運鏡：推拉變焦 Dolly zoom",
+      "value": "the camera moves backward while zooming in to maintain subject size",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-027",
+      "category": "light",
+      "name": "藍調時刻",
+      "value": "cool blue-hour ambient light with subtle warm practical lights",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-028",
+      "category": "light",
+      "name": "倫勃朗光",
+      "value": "directional soft key light creating a small triangle of light on the shadowed cheek",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-029",
+      "category": "light",
+      "name": "蝴蝶光",
+      "value": "soft frontal overhead key light with a small shadow beneath the nose",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-030",
+      "category": "light",
+      "name": "側光",
+      "value": "directional side lighting revealing form and texture",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-031",
+      "category": "light",
+      "name": "輪廓光",
+      "value": "subtle rim light separating the subject from the background",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-032",
+      "category": "light",
+      "name": "低調光",
+      "value": "low-key lighting with deep shadows and selective highlights",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-033",
+      "category": "light",
+      "name": "高調光",
+      "value": "high-key lighting with soft shadows and bright even exposure",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-034",
+      "category": "light",
+      "name": "體積光",
+      "value": "visible shafts of light through atmospheric haze",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-035",
+      "category": "light",
+      "name": "實景光源",
+      "value": "motivated lighting from visible lamps and practical fixtures",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-036",
+      "category": "light",
+      "name": "月光",
+      "value": "cool soft moonlight with restrained highlights",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-037",
+      "category": "style",
+      "name": "黑色電影",
+      "value": "film noir aesthetic, monochrome tones, dramatic shadow patterns",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-038",
+      "category": "style",
+      "name": "暗黑奇幻",
+      "value": "dark fantasy cinema, atmospheric depth, restrained supernatural imagery",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-039",
+      "category": "style",
+      "name": "紀錄片寫實",
+      "value": "observational documentary aesthetic, natural textures and restrained grading",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-040",
+      "category": "style",
+      "name": "復古膠片",
+      "value": "analog film aesthetic, fine grain, gentle highlight roll-off",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-041",
+      "category": "style",
+      "name": "低多邊形",
+      "value": "stylized low-poly 3D forms, clean silhouettes and coherent palette",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-042",
+      "category": "style",
+      "name": "復古石版印刷",
+      "value": "vintage lithographic illustration, textured ink and paper",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-043",
+      "category": "style",
+      "name": "極簡產品攝影",
+      "value": "minimal studio product photography, clean surfaces and controlled reflections",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-044",
+      "category": "style",
+      "name": "繪本插畫",
+      "value": "storybook illustration, tactile brushwork and gentle color transitions",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-045",
+      "category": "scene",
+      "name": "現代高樓天台",
+      "value": "modern skyscraper rooftop overlooking a dense city skyline",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-046",
+      "category": "scene",
+      "name": "古典劇院",
+      "value": "ornate historic theatre with velvet seats and a broad stage",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-047",
+      "category": "scene",
+      "name": "竹林小徑",
+      "value": "dense bamboo grove with a narrow path and drifting mist",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-048",
+      "category": "scene",
+      "name": "台灣廟宇",
+      "value": "traditional Taiwanese temple courtyard with carved pillars and incense haze",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-049",
+      "category": "scene",
+      "name": "雪地森林",
+      "value": "snow-covered conifer forest with distant mountain silhouettes",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-050",
+      "category": "scene",
+      "name": "地下停車場",
+      "value": "concrete underground parking garage with repeating pillars",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-051",
+      "category": "scene",
+      "name": "現代捷運車廂",
+      "value": "modern metro carriage with reflective windows and clean interior lighting",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-052",
+      "category": "scene",
+      "name": "攝影棚",
+      "value": "neutral studio with a seamless backdrop and controlled lighting",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-053",
+      "category": "scene",
+      "name": "海岸公路",
+      "value": "coastal road overlooking the ocean with distant cliffs",
+      "extra": {}
+    },
+    {
+      "id": "tokenloop-cinema-v1-054",
+      "category": "scene",
+      "name": "復古商店",
+      "value": "small vintage shop with wooden shelves and warm practical lights",
+      "extra": {}
+    }
+  ]
+}
